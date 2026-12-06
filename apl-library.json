@@ -1,0 +1,20 @@
+{
+  "name": "dynamicprompts",
+  "package": "dynamicprompts",
+  "version": "1.0.0",
+  "title": "مكتبة dynamicprompts — مكتبة dynamicprompts للغة APL للغة APL",
+  "description": "مكتبة dynamicprompts للغة APL. كلمات عربية للغة APL تلف حزمة dynamicprompts.",
+  "entry": "dynamicprompts_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dynamicprompts"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dynamicprompts"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dynamicprompts"
+}
