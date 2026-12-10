@@ -3,7 +3,7 @@
  "package": "dynamicprompts",
  "version": "1.0.0",
  "title": "مكتبة dynamicprompts للغة APL",
- "description": "مكتبة dynamicprompts للغة APL. كلمات عربية للغة APL تلف حزمة dynamicprompts.",
+ "description": "قوالب التوجيهات النصية لـ Stable Diffusion بأسماء عربية: توليد النصوص وإعداد التحليل.",
  "entry": "dynamicprompts_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
